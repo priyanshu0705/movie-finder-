@@ -8,9 +8,7 @@
 //   let result = await fetch(url);
 //    return result.json();
 // }
-// moviefinder.js
-// http://www.omdbapi.com/?i=tt3896198&apikey=2332f74e
-// Example search URL: https://omdbapi.com/?s=thor&page=1&apikey=2332f74e
+
 
 // const movie = async (search) => {
 //   const url = `https://omdbapi.com/?s=${encodeURIComponent(search)}&page=1&apikey=2332f74e`;
@@ -69,4 +67,5 @@ async function searchmovies() {
     container.innerHTML= `<p> error occured  </p>`;
    }   
 }
+
 
